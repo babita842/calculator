@@ -1,0 +1,67 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@500&display=swap');
+
+body {
+  background: linear-gradient(135deg, #1f1c2c, #928dab);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Orbitron', sans-serif;
+  margin: 0;
+}
+
+.calculator {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(20px);
+  border-radius: 20px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.37);
+  padding: 30px;
+  width: 320px;
+}
+
+.display {
+  background: rgba(255, 255, 255, 0.2);
+  color: #fff;
+  padding: 20px;
+  font-size: 2.2em;
+  text-align: right;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  min-height: 60px;
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+}
+
+.btn {
+  background: rgba(255, 255, 255, 0.2);
+  border: none;
+  color: white;
+  font-size: 1.5em;
+  padding: 20px;
+  border-radius: 15px;
+  transition: 0.2s;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: rgba(255, 255, 255, 0.3);
+}
+
+.operator {
+  color: #ff8c00;
+}
+
+.equal {
+  grid-column: span 2;
+  background: #00c9ff;
+  color: black;
+  font-weight: bold;
+}
+
+.equal:hover {
+  background: #00b1e1;
+}
